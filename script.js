@@ -1,28 +1,28 @@
 // Массив изображений с описаниями
 const images = [
-    {
-      url: "https://img.freepik.com/free-photo/painting-mountain-lake-with-mountain-background_188544-9126.jpg",
+      {
+        url: "https://img.freepik.com/free-photo/painting-mountain-lake-with-mountain-background_188544-9126.jpg",
         description: "Живописное горное озеро с отражением вершин"
     },
     {
-        url: "https://img.freepik.com/free-photo/landscape-mountains_1417-2100.jpg",
-        description: "Горный пейзаж с озерами и зелеными долинами"
+        url: "https://img.freepik.com/free-photo/landscape-mountains-snow_1417-2102.jpg",
+        description: "Горные склоны в летний день"
     },
     {
-        url: "https://img.freepik.com/free-photo/landscape-morning-fog-mountains-with-hot-air-balloons-sunrise_1417-1058.jpg",
-        description: "Утренний туман в горах с воздушными шарами на восходе"
+          url: "https://img.freepik.com/free-photo/beautiful-shot-of-a-river-in-the-middle-of-a-forest_181624-1707.jpg",
+        description: "Лесная река: чистая вода"
     },
     {
-        url: "https://img.freepik.com/free-photo/beautiful-shot-of-a-clear-lake-next-to-a-forest_181624-1706.jpg",
-        description: "Кристально чистое озеро рядом с хвойным лесом"
+        url: "https://img.freepik.com/free-photo/beautiful-shot-crystal-clear-lake-surrounded-by-lush-green-forest_181624-1705.jpg",
+        description: "Море с чистой водой, возле скал"
     },
     {
-        url: "https://img.freepik.com/free-photo/beautiful-view-of-the-mountain-range_181624-29295.jpg",
-        description: "Панорамный вид на горную цепь с облаками"
+        url: "https://img.freepik.com/free-photo/beautiful-view-greenery-bridge-forest-perfect-background_181624-16627.jpg",
+        description: "Водопад в национальном парке Йосемити"
     },
     {
-        url: "https://img.freepik.com/free-photo/beautiful-shot-of-a-river-in-the-middle-of-a-forest_181624-1707.jpg",
-        description: "Река, протекающая через густой лес в солнечный день"
+        url: "https://img.freepik.com/free-photo/beautiful-shot-of-a-lighthouse-on-a-cliff-by-the-sea_181624-1852.jpg",
+         description:"Горное озеро"
     }
 ];
 // Элементы DOM
